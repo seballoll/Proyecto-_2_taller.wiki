@@ -66,7 +66,24 @@ Formato en el que se guarda la info en el txt:
 ***
 ![main](https://user-images.githubusercontent.com/85382606/123206023-295c2200-d478-11eb-97f0-a3cb09aedebb.jpeg)
 
+
 ![level1](https://user-images.githubusercontent.com/85382606/123206794-899f9380-d479-11eb-8658-07a9b913f1e6.jpeg)
+
+
+![level2](https://user-images.githubusercontent.com/85382606/123206822-97edaf80-d479-11eb-8a77-0f525aa75419.jpeg)
+
+
+![level3](https://user-images.githubusercontent.com/85382606/123206831-9a500980-d479-11eb-80ac-86e9dd8720f3.jpeg)
+
+
+![about](https://user-images.githubusercontent.com/85382606/123206837-9cb26380-d479-11eb-815e-df0ae6def6f7.jpeg)
+
+
+![instructions](https://user-images.githubusercontent.com/85382606/123206839-9de39080-d479-11eb-8ea7-5ada7372a261.jpeg)
+
+
+![leaderboard](https://user-images.githubusercontent.com/85382606/123206841-9f14bd80-d479-11eb-82b2-6dd0fcf80103.jpeg)
+
 
 *Conclusiones*
  ***
