@@ -1,3 +1,12 @@
-**Introducción**
+**Documentación del proyecto**
 
-Esta es la introducción 
+*Introducción*
+
+*Secciones de código*
+
+*Resultados*
+
+*Conclusiones*
+
+*Recomendaciones*
+
