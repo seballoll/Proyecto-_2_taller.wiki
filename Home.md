@@ -64,7 +64,7 @@ Formato en el que se guarda la info en el txt:
 
 *Resultados*
 ***
-
+![main](https://user-images.githubusercontent.com/85382606/123206023-295c2200-d478-11eb-97f0-a3cb09aedebb.jpeg)
 
 *Conclusiones*
  ***
