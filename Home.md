@@ -2,7 +2,9 @@
 
 ## *Introducción*
 
+#### A los ingenieros Sebastián Chen y Abraham Venegas se les encomendó la creación de una aplicación prueba de concepto que permita comprobar las capacidades de un producto. Mientras desarollábamos dicha aplicación, la empresa para la que trabajamos decidió que sería conveniente realizar otra aplicación similar. Las pruebas a realizar tienen el propósito de evaluar el desempeño en escenarios en que la cantidad de elementos en pantalla es mayor, y no saben si esto puede tener un efecto significativo sobre el desempeño en comparación a otros computadores similares.
 
+#### Por lo que los ingenieros deciden hacer un juego llamado 立竜の物語 (Ritsuryu no monogatari) que significa "La historia del dragón ascendente" que trata de la historia del camino del ninja del espíritu dragón que está en la travesía para cumplir su misión ninja, por lo que tiene que superar tres pruebas muy similares, pero que van aumentando la dificultad. Cada reto consiste en el ninja encerrado en un cubo invisible en el que aparecen shurikens que empiezan a rebotar de manera totalmente aleatoria, el ninja debe vitar que lo golpeen durante un minuto, si un shuriken lo golpea pierde una vida y si lo golpean tres vidas muere, la cantidad de shurikens aumenta en cada reto, por lo que debe esforzarse aún más, al final, se da cuenta de su desempeño con respecto a otros ninjas.
 
 ## *Secciones de código*
 
@@ -101,7 +103,7 @@ for x in amount_shuriken:
 ```
 ## *Resultados*
 
-#### Se determinó un tamaño de 700x500 pixeles, además se utilizó una imagen distinta para cada pantalla, además de un tema musical acorde para cada situación, en cada nivel es distinto aumentando la intensidad conforme progresa la dificultad y también se añadieron sonidos a los shurikens, y un tema de fondo para la pantalla principal. Además se asignaron unas imagen para los shurikens y una para el ninja.
+#### Se determinó un tamaño de 700x700 pixeles, además se utilizó una imagen distinta para cada pantalla, además de un tema musical acorde para cada situación, en cada nivel es distinto aumentando la intensidad conforme progresa la dificultad y también se añadieron sonidos a los shurikens, y un tema de fondo para la pantalla principal. Además se asignaron unas imagen para los shurikens y una para el ninja.
 
 ![main](https://user-images.githubusercontent.com/85382606/123206023-295c2200-d478-11eb-97f0-a3cb09aedebb.jpeg)
 Figura 1: pantalla principal del juego
@@ -135,7 +137,4 @@ Figura 7: pantalla de tabla de puntuaciones
 ## *Recomendaciones*
 
 * Se recomienda brindar documentación interna para facilitar la lectura del código.
-* Se recomienda investigar funciones nuevas para facilitar el código y mejorar el rendimiento.
-* Se recomienda  
-
-
+* Se recomienda investigar funciones nuevas para facilitar el código y mejorar el rendimiento.  
