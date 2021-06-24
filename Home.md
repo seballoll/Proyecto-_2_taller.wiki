@@ -70,7 +70,7 @@ Formato en el que se guarda la info en el txt:
  ***
 
 * Se aplicó el concepto de clases para ahorrar espacio de código y mejorar la lectura del mismo.
-* Se logró utilizar la herramienta de Quickshort con eficacia al igual que en la tarea 4 de taller.
+* Se logró utilizar la herramienta de Quicksort con eficacia al igual que en la tarea 4 de taller.
 * Se utilizó Pygame y varias librerías para lograr un resultado más fluido y realista a un juego verdadero.
 * Se logró cumplir con la mayoría de requerimientos solicitados en el machote del proyecto.
 * Se desarrolló la mayoría de conceptos obtenidos en el curso para la creación del juego.
@@ -80,6 +80,6 @@ Formato en el que se guarda la info en el txt:
 
 * Se recomienda brindar documentación interna para facilitar la lectura del código.
 * Se recomienda investigar funciones nuevas para facilitar el código y mejorar el rendimiento.
-* Se recomienda> 
+* Se recomienda  
 
 
