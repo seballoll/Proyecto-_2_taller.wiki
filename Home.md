@@ -60,8 +60,9 @@ Formato en el que se guarda la info en el txt:
 ```
 [jugador/puntos]
 
-para el movimiento del ninja utilizamos las teclas w a s d, arriba, izquierda, abajo y derecha respectivamente, y el ninja tiene una velocidad fija, al combinar dos teclas puede moverse de forma diagonal y si presiona teclas contrarias cancela el movimiento, y en la misma función se limitan los bordes de la pantalla para que no se salga del marco.
+#### Para el movimiento del ninja utilizamos las teclas "w", "a", "s" y "d", arriba, izquierda, abajo y derecha respectivamente, y el ninja tiene una velocidad fija, al combinar dos teclas puede moverse de forma diagonal y si presiona teclas contrarias cancela el movimiento, y en la misma función se limitan los bordes de la pantalla para que no se salga del marco.
 
+```
 def ninja_movement(keysmovement, ninja):
    if keysmovement[pygame.K_w] and ninja.y - 5 > 0:  # going up when u press W
        ninja.y -= 5
@@ -71,9 +72,9 @@ def ninja_movement(keysmovement, ninja):
        ninja.x -= 5
    if keysmovement[pygame.K_d] and ninja.x + 50 < 700:  # going right when u press D
        ninja.x += 5
+```
 
-
-para mover los shurikens por la pantalla es un poco más sencillo ya que no requiere eventos de teclado, por lo que se decidió usar el propio loop del juego para revisar la localización de cada shuriken, asi que los objetos van dentro de una lista, se revisa uno por uno utilizando un for. Al estar en contacto con un borde cada shuriken rebota en direccion aleatoria segun el borde y reproduce un sonido. Ademas aprovechando las comparaciones se agrego la revision si esta en contacto con el ninja y le baja vida de ser asi
+#### Para mover los shurikens por la pantalla es un poco más sencillo ya que no requiere eventos de teclado, por lo que se decidió usar el propio loop del juego para revisar la localización de cada shuriken, así que los objetos van dentro de una lista, se revisa uno por uno utilizando un for. Al estar en contacto con un borde cada shuriken rebota en dirección aleatoria según el borde y reproduce un sonido. Además, aprovechando las comparaciones se agrego la revisión si esta en contacto con el ninja y le baja vida de ser así.
 
 ```
 for x in amount_shuriken:
